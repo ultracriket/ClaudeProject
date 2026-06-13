@@ -1,0 +1,30 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcworkspace
+*.xcodeproj
+.idea/
+.vs/
+
+# Compiled source
+*.pdb
+*.lib
+*.exp
+*.dll
+*.exe
+
+# Plugins - VibeUE is a third-party plugin, not tracked in this repo
+Plugins/VibeUE/
+
+# OS
+Thumbs.db
+.DS_Store
